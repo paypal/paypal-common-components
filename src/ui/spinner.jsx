@@ -93,6 +93,7 @@ export function SpinnerPage(
   return (
     <html>
       <head>
+        <meta name="color-scheme" content="only light" />
         <title>PayPal</title>
         <meta name="viewport" content="width=device-width, initial-scale=1" />
       </head>

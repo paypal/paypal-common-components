@@ -18,6 +18,22 @@ describe(`paypal spinner component happy path`, () => {
     }
   });
 
+  it("should declare color-scheme only light as the first child of head", () => {
+    const domNode = (<SpinnerPage />).render(dom());
+
+    const firstChild = domNode.querySelector("head").firstElementChild;
+
+    if (
+      !firstChild ||
+      firstChild.getAttribute("name") !== "color-scheme" ||
+      firstChild.getAttribute("content") !== "only light"
+    ) {
+      throw new Error(
+        `Expected first child of spinner page head to be color-scheme only light meta`
+      );
+    }
+  });
+
   it("should render the spinner component with children", () => {
     const spinnerPage = (
       <SpinnerPage>
